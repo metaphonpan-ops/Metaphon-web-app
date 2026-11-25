@@ -1,0 +1,26 @@
+[
+    {
+        "userid": 1,
+        "userFullName": "Somchai Jaidee",
+        "userEmail": "somchai.jai@mail.com",
+        "userAvatar": "/images/images (1).jfif",
+        "userRole": "Administrator",
+        "userActive": true
+    },
+    {
+        "userid": 2,
+        "userFullName": "Sarah Smith",
+        "userEmail": "sarah.smith@mail.com",
+        "userAvatar": "/images/images (2).jfif",
+        "userRole": "Staff",
+        "userActive": true
+    },
+    {
+        "userid": 3,
+        "userFullName": "John Doe",
+        "userEmail": "john.doe@mail.com",
+        "userAvatar": "/images/images (3).jfif",
+        "userRole": "Staff",
+        "userActive": true
+    },
+]
