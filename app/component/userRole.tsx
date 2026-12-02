@@ -11,7 +11,7 @@ export default function UserRole({ role }: { role: any }) {
     return (
         <span className="inline-block rounded-full bg-blue-600 px-3 py-1 text-xs text-white">
     {content}
-</span>
+        </span>
 
     );
 }
